@@ -95,14 +95,6 @@ def chat(req: ChatRequest):
     reply = "".join(b.text for b in response.content if b.type == "text")
     return {"reply": reply or "Maaf kijiye, is sawal ka jawab nahi de sakta."}
 
-
-@app.get("/")
-def home():
-    return {
-        "status": "running",
-        "message": "Stockology AI Chatbot is live"
-    }
-
 FRONTEND_DIR = Path(__file__).resolve().parent.parent / "frontend"
 
 @app.get("/")
