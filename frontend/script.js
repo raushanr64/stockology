@@ -73,10 +73,17 @@ langButtons.forEach((b) => b.addEventListener("click", () => {
   applyLanguage();
 }));
 
-fetch(API.replace("/chat", "/faqs"))
-  .then((res) => (res.ok ? res.json() : []))
-  .then((list) => { questions = list; showSuggestions(); })
-  .catch(() => {});
+async function loadFaqs() {
+  try {
+    const res = await fetch(`/faqs?language=${lang}`);
+    if (!res.ok) throw new Error("FAQ loading failed");
+    questions = await res.json();
+    showSuggestions();
+  } catch (e) {
+    questions = [];
+    showSuggestions();
+  }
+}
 
 applyLanguage();
 
