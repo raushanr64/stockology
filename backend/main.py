@@ -4,6 +4,8 @@ import os
 import re
 from pathlib import Path
 from typing import Literal
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 
 import anthropic
 from dotenv import load_dotenv
@@ -100,3 +102,12 @@ def home():
         "status": "running",
         "message": "Stockology AI Chatbot is live"
     }
+
+FRONTEND_DIR = Path(__file__).resolve().parent.parent / "frontend"
+
+@app.get("/")
+def home():
+    return FileResponse(FRONTEND_DIR / "index.html")
+
+app.mount("/", StaticFiles(directory=FRONTEND_DIR), name="frontend")
+
