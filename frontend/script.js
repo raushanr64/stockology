@@ -59,10 +59,10 @@ function showSuggestions() {
   questions.forEach((q) => {
     const chip = document.createElement("button");
     chip.type = "button";
-    chip.textContent = q[lang];
+    chip.textContent = q;
     chip.addEventListener("click", () => {
       if (button.disabled) return;
-      input.value = q[lang];
+      input.value = q;
       form.requestSubmit();
     });
     suggestions.appendChild(chip);
