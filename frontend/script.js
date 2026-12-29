@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:8000/chat";
+const API = "https://stockology-d6uy.onrender.com/chat";
 const form = document.getElementById("form");
 const input = document.getElementById("input");
 const box = document.getElementById("messages");
