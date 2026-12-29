@@ -92,3 +92,11 @@ def chat(req: ChatRequest):
         raise HTTPException(502, "AI service se jawab nahi mila")
     reply = "".join(b.text for b in response.content if b.type == "text")
     return {"reply": reply or "Maaf kijiye, is sawal ka jawab nahi de sakta."}
+
+
+@app.get("/")
+def home():
+    return {
+        "status": "running",
+        "message": "Stockology AI Chatbot is live"
+    }
