@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Chatbot (Demo)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="chat">
+    <header>
+      <span>Stockology Support (Demo)</span>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="hi">हिंदी</button>
+      </div>
+    </header>
+    <div id="messages" aria-live="polite"></div>
+    <div id="suggestions"></div>
+    <p class="note" id="note">Investment advice nahi. OTP, PIN ya password mat likhein.</p>
+    <form id="form">
+      <input id="input" placeholder="Apna sawal likhein..." maxlength="1000" autocomplete="off" required>
+      <button id="send">Send</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

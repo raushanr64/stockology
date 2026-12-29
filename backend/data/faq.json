@@ -1,0 +1,123 @@
+[
+  {
+    "id": "open",
+    "question": {
+      "en": "How to open a Demat account?",
+      "hi": "डीमैट अकाउंट कैसे खोलें?"
+    },
+    "answer": {
+      "en": "Click 'Open Demat Account' on stockologysecurities.com. For help, call 07314258021.",
+      "hi": "stockologysecurities.com पर 'Open Demat Account' पर क्लिक करें। मदद के लिए 07314258021 पर कॉल करें।"
+    },
+    "keywords": [
+      [
+        "account",
+        "demat",
+        "अकाउंट",
+        "खाता",
+        "डीमैट"
+      ],
+      [
+        "open",
+        "khol",
+        "खोल",
+        "ओपन"
+      ]
+    ]
+  },
+  {
+    "id": "close",
+    "question": {
+      "en": "How to close my account?",
+      "hi": "अकाउंट कैसे बंद करें?"
+    },
+    "answer": {
+      "en": "See the 'Account Closure' page on stockologysecurities.com, or call 07314258021.",
+      "hi": "stockologysecurities.com पर 'Account Closure' पेज देखें, या 07314258021 पर कॉल करें।"
+    },
+    "keywords": [
+      [
+        "account",
+        "demat",
+        "अकाउंट",
+        "खाता",
+        "डीमैट"
+      ],
+      [
+        "close",
+        "closure",
+        "band",
+        "बंद"
+      ]
+    ]
+  },
+  {
+    "id": "timing",
+    "question": {
+      "en": "What are the office timings?",
+      "hi": "ऑफिस का समय क्या है?"
+    },
+    "answer": {
+      "en": "Monday to Friday 8:30 am to 7:00 pm, Saturday 10:00 am to 5:00 pm.",
+      "hi": "सोमवार से शुक्रवार सुबह 8:30 से शाम 7:00 बजे तक, शनिवार सुबह 10:00 से शाम 5:00 बजे तक।"
+    },
+    "keywords": [
+      [
+        "office",
+        "ऑफिस"
+      ],
+      [
+        "time",
+        "timing",
+        "kab",
+        "hours",
+        "समय",
+        "कब"
+      ]
+    ]
+  },
+  {
+    "id": "agent",
+    "question": {
+      "en": "I want to talk to an agent",
+      "hi": "मुझे एजेंट से बात करनी है"
+    },
+    "answer": {
+      "en": "Please call 07314258021 during office hours. This chat cannot connect you to an agent directly.",
+      "hi": "ऑफिस समय में 07314258021 पर कॉल करें। इस चैट से सीधे एजेंट से कनेक्ट नहीं होता।"
+    },
+    "keywords": [
+      [
+        "agent",
+        "executive",
+        "insaan",
+        "एजेंट"
+      ],
+      [
+        "baat",
+        "talk",
+        "connect",
+        "call",
+        "बात"
+      ]
+    ]
+  },
+  {
+    "id": "services",
+    "question": {
+      "en": "What services do you offer?",
+      "hi": "आप कौन सी सेवाएँ देते हैं?"
+    },
+    "answer": {
+      "en": "Equity delivery and intraday, futures and options, ETF, IPO, stock SIP and mutual funds.",
+      "hi": "इक्विटी डिलीवरी और इंट्राडे, फ्यूचर्स और ऑप्शंस, ETF, IPO, स्टॉक SIP और म्यूचुअल फंड।"
+    },
+    "keywords": [
+      [
+        "service",
+        "services",
+        "सेवा"
+      ]
+    ]
+  }
+]

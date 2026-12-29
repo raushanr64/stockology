@@ -1,0 +1,5 @@
+.env
+.venv/
+.streamlit/
+chroma_db/
+__pycache__/
