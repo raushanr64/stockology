@@ -66,8 +66,8 @@ def health():
 
 
 @app.get("/faqs")
-def faqs():
-    return [i["question"] for i in faq.load()]
+def faqs(language: Literal["hi", "en"] = "hi"):
+    return [i["question"][language] for i in faq.load()]
 
 
 @app.post("/chat")
