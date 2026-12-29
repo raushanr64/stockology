@@ -45,7 +45,9 @@ function applyLanguage() {
   const t = TEXT[lang];
   document.documentElement.lang = lang;
   langButtons.forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
-  showSuggestions();
+
+  loadFaqs();
+
   input.placeholder = t.placeholder;
   note.textContent = t.note;
   button.textContent = t.send;
